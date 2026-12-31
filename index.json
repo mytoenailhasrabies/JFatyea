@@ -1,0 +1,19 @@
+{
+  "manifest": 1,
+  "name": "JFatyea",
+  "id": "my-songs-index",
+  "description": "idk",
+  "lastUpdate": 1798675200,
+  "nongs": {
+    "youtube": {},
+    "hosted": {
+      "papercut-001": {
+        "name": "Papercut",
+        "artist": "JFatyea",
+        "startOffset": 0,
+        "url": "https://raw.githubusercontent.com/mytoenailhasrabies/JFatyea/main/papercut.mp3",
+        "songs": [1]
+      }
+    }
+  }
+}
